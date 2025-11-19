@@ -1,0 +1,36 @@
+   ✓ Processed 3750/3788
+   ✓ Processed 3760/3788
+   ✓ Processed 3770/3788
+   ✓ Processed 3780/3788
+   ✅ 3788 files processed, 0 failed
+
+======================================================================
+DATASET SUMMARY
+======================================================================
+✓ Total samples: 18005
+✓ Feature shape: (18005, 64, 100, 1)
+  - Samples: 18005
+  - Mel bins: 64
+  - Time steps: 100
+  - Channels: 1
+
+✓ Label shape: (18005,)
+✓ Labels: ['healthy', 'dysarthric']
+
+✓ Class distribution:
+  - healthy: 11828 files (65.7%)
+  - dysarthric: 6177 files (34.3%)
+
+💾 Saving processed data...
+✓ Saved: models/X.npy (features)
+✓ Saved: models/y.npy (labels)
+✓ Saved: models/labels.pkl (label names)
+
+📊 Visualizing sample spectrograms...
+✓ Saved: output/sample_spectrograms.png
+
+======================================================================
+✅ DATA PREPARATION COMPLETE!
+======================================================================
+
+Next step: Run python 2_train_model.py
